@@ -1,0 +1,33 @@
+{
+  "name": "money-machine-video",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion bundle",
+    "render": "npx remotion render ExplainerVideo",
+    "upgrade": "npx remotion upgrade"
+  },
+  "dependencies": {
+    "@react-spring/web": "^9.7.0",
+    "@remotion/captions": "4.0.441",
+    "@remotion/cli": "4.0.441",
+    "@remotion/google-fonts": "4.0.441",
+    "@remotion/layout-utils": "^4.0.441",
+    "@remotion/light-leaks": "^4.0.441",
+    "@remotion/media-utils": "4.0.441",
+    "@remotion/noise": "4.0.441",
+    "@remotion/paths": "^4.0.441",
+    "@remotion/shapes": "^4.0.441",
+    "@remotion/transitions": "4.0.441",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "react-simple-maps": "^3.0.0",
+    "recharts": "^2.12.0",
+    "remotion": "4.0.441"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "typescript": "^5.5.0"
+  }
+}

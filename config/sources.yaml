@@ -1,0 +1,75 @@
+# News sources configuration for money-machine-22
+
+rss_feeds:
+  # Tier 1: Wire services (highest reliability)
+  - name: "BBC World News"
+    url: "http://feeds.bbci.co.uk/news/world/rss.xml"
+    tier: 1
+    category: "world"
+
+  - name: "BBC Politics"
+    url: "http://feeds.bbci.co.uk/news/politics/rss.xml"
+    tier: 1
+    category: "politics"
+
+  - name: "Al Jazeera"
+    url: "https://www.aljazeera.com/xml/rss/all.xml"
+    tier: 1
+    category: "world"
+
+  - name: "NPR World"
+    url: "https://feeds.npr.org/1004/rss.xml"
+    tier: 1
+    category: "world"
+
+  - name: "NPR Politics"
+    url: "https://feeds.npr.org/1014/rss.xml"
+    tier: 1
+    category: "politics"
+
+  # Tier 2: Analysis sources
+  - name: "The Guardian World"
+    url: "https://www.theguardian.com/world/rss"
+    tier: 2
+    category: "world"
+
+  - name: "Foreign Policy"
+    url: "https://foreignpolicy.com/feed/"
+    tier: 2
+    category: "analysis"
+
+newsapi:
+  enabled: true
+  queries:
+    - q: "geopolitics OR foreign policy OR international relations"
+      language: "en"
+      sort_by: "relevancy"
+    - q: "sanctions OR trade war OR military OR NATO OR UN"
+      language: "en"
+      sort_by: "publishedAt"
+  categories:
+    - "general"
+    - "politics"
+  max_results_per_query: 20
+
+gdelt:
+  enabled: true
+  themes:
+    - "POLITICS"
+    - "MILITARY"
+    - "DIPLOMACY"
+    - "TRADE"
+    - "SANCTIONS"
+  min_tone: -5  # Filter out extremely negative/sensational
+  max_articles: 30
+
+scraper:
+  enabled: true
+  # User-Agent rotated automatically via http_utils.random_user_agent()
+  user_agent: ""
+  timeout_seconds: 10
+
+ingestion:
+  max_article_age_hours: 24
+  dedup_title_threshold: 85  # rapidfuzz ratio
+  min_article_length: 200  # characters, skip very short articles
