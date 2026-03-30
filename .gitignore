@@ -59,5 +59,6 @@ video/src/compositions/*.meta.json
 # Claude Code internal (all of .claude/ is local dev config)
 .claude/
 
-# BMAD output (generated project context)
+# BMAD (generated project context)
+_bmad/
 bmad_output/
