@@ -56,10 +56,8 @@ video/src/compositions/*.meta.json
 # Keep the directory
 !video/src/compositions/.gitkeep
 
-# Claude Code internal (skills are user-level, not project-level)
-.claude/skills/
-.claude/settings.json
-.claude/todos.json
+# Claude Code internal (all of .claude/ is local dev config)
+.claude/
 
 # BMAD output (generated project context)
 bmad_output/
